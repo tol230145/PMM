@@ -7,7 +7,7 @@ Hier liegen alle Aufgaben, Hausübungen und R-Projekte aus dem
 Wintersemester 2026/27 — jeweils mit R-Skript, Ergebnissen und einer
 kurzen schriftlichen Antwort.
 
-**Letzter Stand:** 2026-11-12
+**Letzter Stand:** 2026-11-27
 
 ---
 
@@ -23,6 +23,23 @@ kurzen schriftlichen Antwort.
 | 2026-10-23 | Wunschthemen für die statistische Bearbeitung | [`2026-10-23_wunschthemen/`](2026-10-23_wunschthemen/) | ✅ erledigt |
 | 2026-11-06 | Chi-Quadrat-Test an den Betriebsdaten | [`2026-11-06_rbasics_chisq/`](2026-11-06_rbasics_chisq/) | ✅ erledigt |
 | 2026-11-08 | Read/Write: Excel einlesen, CSV schreiben | [`2026-11-08_chisq/`](2026-11-08_chisq/) | ✅ erledigt |
+| 2026-11-27 | Recherche: Gewalt gegen Frauen — EU-Vergleich & Nationalitäten | [`2026-11-27_frauengewalt-nationalitaet/`](2026-11-27_frauengewalt-nationalitaet/) | ✅ erledigt |
+
+---
+
+## Kurzfassung: Frauengewalt-Recherche (2026-11-27)
+
+- **Frage:** Gibt es eine österreichische Studie, die Gewalt gegen Frauen nach
+  Nationalität aufschlüsselt?
+- **Befund:** Nein. Die Prävalenzstudie der Statistik Austria erhebt keine
+  Täter-Nationalität. Nationalitätendaten gibt es nur in der PKS
+  (Tatverdächtige) und in der IKF-Frauenmordstudie.
+- **Kernzahlen:** 34,5 % der Frauen (18–74) haben körperliche und/oder sexuelle
+  Gewalt erlebt. Im EU-Vergleich liegt Österreich bei 35,7 % (EU-27: 30,7 %).
+  Bei § 201 Vergewaltigung 2025: 46,9 % ausländische Tatverdächtige;
+  5,8 % aller Tatverdächtigen waren Asylwerber.
+- **Details, Methodik und Quellen:**
+  [`2026-11-27_frauengewalt-nationalitaet/README.md`](2026-11-27_frauengewalt-nationalitaet/README.md)
 
 ---
 
@@ -57,7 +74,7 @@ PMM/
 │       ├── kreuztabelle.csv
 │       ├── erwartet.csv
 │       └── chisq.csv
-└── 2026-11-08_chisq/
+├── 2026-11-08_chisq/
     ├── README.md          # read_excel -> write_csv
     ├── scripts/
     │   ├── analyse.R
@@ -67,6 +84,9 @@ PMM/
     └── output/
         ├── betriebsdaten.csv
         └── kennzahlen.csv
+└── 2026-11-27_frauengewalt-nationalitaet/
+    ├── README.md          # Recherche: Österreich, EU, Nationalitäten
+    └── daten/             # 5 CSVs (EU-Vergleich, Prävalenz, PKS, Femizide)
 ```
 
 ---
