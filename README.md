@@ -7,7 +7,7 @@ Hier liegen alle Aufgaben, Hausübungen und R-Projekte aus dem
 Wintersemester 2026/27 — jeweils mit R-Skript, Ergebnissen und einer
 kurzen schriftlichen Antwort.
 
-**Letzter Stand:** 2026-11-27
+**Letzter Stand:** 2026-12-09
 
 ---
 
@@ -24,6 +24,7 @@ kurzen schriftlichen Antwort.
 | 2026-11-06 | Chi-Quadrat-Test an den Betriebsdaten | [`2026-11-06_rbasics_chisq/`](2026-11-06_rbasics_chisq/) | ✅ erledigt |
 | 2026-11-08 | Read/Write: Excel einlesen, CSV schreiben | [`2026-11-08_chisq/`](2026-11-08_chisq/) | ✅ erledigt |
 | 2026-11-27 | Recherche: Gewalt gegen Frauen — EU-Vergleich & Nationalitäten | [`2026-11-27_frauengewalt-nationalitaet/`](2026-11-27_frauengewalt-nationalitaet/) | ✅ erledigt |
+| 2026-12-09 | Praxistest: Bäckerei — Chi-Quadrat in R und Excel (Aufgaben 1–3) | [`2026-12-09__baeckerei/`](2026-12-09__baeckerei/) | ✅ erledigt |
 
 ---
 
@@ -84,19 +85,29 @@ PMM/
     └── output/
         ├── betriebsdaten.csv
         └── kennzahlen.csv
-└── 2026-11-27_frauengewalt-nationalitaet/
+├── 2026-11-27_frauengewalt-nationalitaet/
     ├── README.md          # Recherche: Österreich, EU, Nationalitäten
     └── daten/             # 5 CSVs (EU-Vergleich, Prävalenz, PKS, Femizide)
+└── 2026-12-09__baeckerei/
+    ├── README.md          # Praxistest: alle Antworten zu Aufgaben 1–3
+    ├── analyse.R          # Einlesen, is_ok, Kreuztabelle, Chi-Quadrat
+    ├── baeckerei.xlsx     # Excel-Auswertung mit Formeln
+    ├── daten/
+    │   └── teiglinge.csv
+    └── ergebnisse/
+        ├── kreuztabelle.csv
+        └── chisq_test.txt
 ```
 
 ---
 
 ## Schnellstart
 
-**RStudio:** Bei `2026-11-06_rbasics_chisq` und `2026-11-08_chisq` die
-jeweilige `.Rproj`-Datei öffnen und das Skript ausführen. Bei den
-älteren Datums-Ordnern das Arbeitsverzeichnis auf den Repo-Root setzen
-(`setwd("C:/Schule/PMM-GRG/PMM")`) und das Skript von dort starten.
+**RStudio:** Bei `2026-11-06_rbasics_chisq`, `2026-11-08_chisq` und
+`2026-12-09__baeckerei` die jeweilige `.Rproj`-Datei öffnen und das Skript
+ausführen. Bei den älteren Datums-Ordnern das Arbeitsverzeichnis auf den
+Repo-Root setzen (`setwd("C:/Schule/PMM-GRG/PMM")`) und das Skript von dort
+starten.
 
 **Kommandozeile (im Repo-Root):**
 
@@ -110,6 +121,9 @@ Rscript main.R
 
 cd ../2026-11-08_chisq
 Rscript scripts/analyse.R
+
+cd ../2026-12-09__baeckerei
+Rscript analyse.R
 ```
 
 ---

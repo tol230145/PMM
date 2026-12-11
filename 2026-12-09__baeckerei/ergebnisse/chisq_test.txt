@@ -1,0 +1,11 @@
+Chi-Quadrat-Test: Backlinie x is_ok
+Sollgewicht 80 g, Toleranz +/- 1,5 g (78,5 bis 81,5 g)
+
+
+	Pearson's Chi-squared test
+
+data:  kreuztabelle
+X-squared = 13.331, df = 3, p-value = 0.003973
+
+
+X2 = 13.331 | df = 3 | p-Wert = 0.00397276 
