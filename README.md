@@ -24,7 +24,7 @@ kurzen schriftlichen Antwort.
 | 2026-11-06 | Chi-Quadrat-Test an den Betriebsdaten | [`2026-11-06_rbasics_chisq/`](2026-11-06_rbasics_chisq/) | ✅ erledigt |
 | 2026-11-08 | Read/Write: Excel einlesen, CSV schreiben | [`2026-11-08_chisq/`](2026-11-08_chisq/) | ✅ erledigt |
 | 2026-11-27 | Recherche: Gewalt gegen Frauen — EU-Vergleich & Nationalitäten | [`2026-11-27_frauengewalt-nationalitaet/`](2026-11-27_frauengewalt-nationalitaet/) | ✅ erledigt |
-| 2026-12-09 | Praxistest: Bäckerei — Chi-Quadrat in R und Excel (Aufgaben 1–3) | [`2026-12-09__baeckerei/`](2026-12-09__baeckerei/) | ✅ erledigt |
+| 2026-12-09 | Praxistest: Bäckerei — Chi-Quadrat in R und Excel (Aufgaben 1–4) | [`2026-12-09__baeckerei/`](2026-12-09__baeckerei/) | ✅ erledigt |
 
 ---
 
@@ -89,11 +89,14 @@ PMM/
     ├── README.md          # Recherche: Österreich, EU, Nationalitäten
     └── daten/             # 5 CSVs (EU-Vergleich, Prävalenz, PKS, Femizide)
 └── 2026-12-09__baeckerei/
-    ├── README.md          # Praxistest: alle Antworten zu Aufgaben 1–3
+    ├── README.md          # Praxistest: alle Antworten zu Aufgaben 1–4
     ├── analyse.R          # Einlesen, is_ok, Kreuztabelle, Chi-Quadrat
     ├── baeckerei.xlsx     # Excel-Auswertung mit Formeln
+    ├── studierende.R      # Aufgabe 4: Original-Skript
+    ├── studierende_auswertung.R
     ├── daten/
-    │   └── teiglinge.csv
+    │   ├── teiglinge.csv
+    │   └── studierende.csv
     └── ergebnisse/
         ├── kreuztabelle.csv
         └── chisq_test.txt
